@@ -7760,5 +7760,95 @@
         "chuva_principal_mm": 20.1
       }
     ]
+  },
+  "2026-12-27": {
+    "emitida": "2026-12-27T07:00",
+    "nivel_atual": 2.35,
+    "dias": [
+      {
+        "data": "2026-12-28",
+        "media": 2.54,
+        "min": 2.28,
+        "max": 3.09,
+        "pico": 2.65,
+        "pico_max": 3.25,
+        "fator_faixa": 2.72,
+        "prob_inundacao": 0.006,
+        "chuva_mm": 7.2,
+        "chuva_principal_mm": 4.9
+      },
+      {
+        "data": "2026-12-29",
+        "media": 2.77,
+        "min": 2.5,
+        "max": 3.32,
+        "pico": 2.82,
+        "pico_max": 3.42,
+        "fator_faixa": 1.14,
+        "prob_inundacao": 0.0,
+        "chuva_mm": 2.7,
+        "chuva_principal_mm": 7.8
+      },
+      {
+        "data": "2026-12-30",
+        "media": 2.79,
+        "min": 2.52,
+        "max": 3.35,
+        "pico": 2.81,
+        "pico_max": 3.41,
+        "fator_faixa": 0.73,
+        "prob_inundacao": 0.0,
+        "chuva_mm": 2.6,
+        "chuva_principal_mm": 4.1
+      },
+      {
+        "data": "2026-12-31",
+        "media": 2.63,
+        "min": 2.32,
+        "max": 3.7,
+        "pico": 2.69,
+        "pico_max": 3.75,
+        "fator_faixa": 0.9,
+        "prob_inundacao": 0.003,
+        "chuva_mm": 9.0,
+        "chuva_principal_mm": 12.2
+      },
+      {
+        "data": "2027-01-01",
+        "media": 2.53,
+        "min": 2.22,
+        "max": 3.6,
+        "pico": 2.64,
+        "pico_max": 3.7,
+        "fator_faixa": 0.67,
+        "prob_inundacao": 0.0,
+        "chuva_mm": 8.4,
+        "chuva_principal_mm": 6.7
+      },
+      {
+        "data": "2027-01-02",
+        "media": 2.78,
+        "min": 2.29,
+        "max": 3.91,
+        "pico": 2.8,
+        "pico_max": 3.98,
+        "fator_faixa": 0.73,
+        "prob_inundacao": 0.001,
+        "chuva_mm": 10.0,
+        "chuva_principal_mm": 20.7
+      },
+      {
+        "data": "2027-01-03",
+        "media": 2.97,
+        "min": 2.37,
+        "max": 4.12,
+        "pico": 3.11,
+        "pico_max": 4.33,
+        "fator_faixa": 0.77,
+        "prob_inundacao": 0.007,
+        "chuva_mm": 6.8,
+        "chuva_principal_mm": 2.9
+      }
+    ]
   }
 }
